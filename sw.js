@@ -33,7 +33,8 @@ self.addEventListener('activate', (event) => {
 function fetchWithTimeout(request) {
   return new Promise((resolve, reject) => {
     const timer = setTimeout(() => reject(new Error('timeout')), NETWORK_TIMEOUT_MS);
-    fetch(request).then(
+    // no-cache: chiede sempre al server se la pagina è cambiata (GitHub Pages la tiene in cache 10 minuti)
+    fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' }).then(
       (res) => { clearTimeout(timer); resolve(res); },
       (err) => { clearTimeout(timer); reject(err); }
     );
