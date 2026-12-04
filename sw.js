@@ -1,9 +1,9 @@
 /* Generato da vite.soffitta.config.ts: non modificare a mano. */
-const CACHE = 'soffitta-2431ce788687';
+const CACHE = 'soffitta-c87f53174e6f';
 const PRECACHE = [
   "./",
-  "./assets/soffitta-Buehmi10.css",
-  "./assets/soffitta-Dzm5cCIP.js",
+  "./assets/soffitta-D5djRpbn.js",
+  "./assets/soffitta-DWh_UDF7.css",
   "./index.html",
   "./icons/apple-touch-icon.png",
   "./icons/favicon-32.png",
